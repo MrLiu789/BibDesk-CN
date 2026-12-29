@@ -1,0 +1,30 @@
+{
+  "WebGroupDownloads.html": {
+    ">Downloads<": ">下载<",
+    "(Source)": "（来源）",
+    ">Downloading<": ">正在下载<",
+    ">Finished<": ">已完成<",
+    ">Failed<": ">已失败<",
+    "value=\"Cancel\"": "value=\"取消\"",
+    "Cancel download": "取消下载",
+    "value=\"Remove\"": "value=\"移除\"",
+    "Remove download": "移除下载记录",
+    "value=\"Clear\"": "value=\"清除\"",
+    "Remove all finished and failed downloads": "移除所有已完成和失败的下载记录",
+    "No Downloads": "暂无下载",
+    "Automatically remove finished downloads": "自动移除已完成的下载记录",
+    "Automatically remove failed downloads": "自动移除失败的下载记录"
+  },
+  "WebGroupStartPage.html": {
+    "BibDesk Web Group": "BibDesk 网页组",
+    "[Downloads]": "[下载]",
+    "[Help]": "[帮助]",
+    "BibDesk recognizes bibliographic information on some web pages and processes them for easy searching and single-click import. Supported sites and formats:": "BibDesk 可识别部分网页中的文献信息，方便检索和一键导入。支持以下网站和格式。",
+    "These sites are fully accessible for anyone.": "所有人均可免费访问这些网站的全部内容。",
+    "Free Sites": "免费网站",
+    "These sites require a subscription by you or your institution to access their full content. A subset of the content may be available to everybody.": "访问全部内容需要个人或机构订阅。部分内容可能免费开放。",
+    "Subscription Sites": "订阅网站",
+    "Formats which can be embedded in web pages and extracted from there.": "可嵌入网页并从中提取的格式。",
+    "General Formats": "通用格式"
+  }
+}

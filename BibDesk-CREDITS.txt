@@ -1,0 +1,53 @@
+Web Home:
+	https://bibdesk.sourceforge.io
+
+Design and Engineering:
+	Christiaan M. Hofman
+         Adam R. Maxwell
+         Michael O. McCracken
+
+Translation:
+	Corentin Cras-Méneur (French)
+	Josy Rochaud (French)
+	Florian Beyerlein (German)
+
+Many thanks to the denizens of the bibdesk-users and bibdesk-develop mailing lists for testing, bug reporting and design discussions!
+
+Testing:
+	You, maybe? If you find a bug, please file a bug report.
+	Feature requests & suggestions can be filed as well.
+
+With special thanks to:
+	The authors of tclbibtex; 
+	Donald E. Knuth, Leslie Lamport.
+	Gregory P. Ward, whose btparse library made the hard bits easy.
+	The Omni Group for bits of their OmniFrameworks. See below for a copy of the Omni Source License.
+         Frans Faase for the code which converts HTML to TeX in the RIS parser.
+         Aram Greenman for the AGRegex framework, which provides a Cocoa interface to PCRE.
+	
+Warranty Information:
+The current version and all subsequent versions are licensed under the BSD License:
+
+This software is Copyright © 2001-2026, Michael O. McCracken
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+•  Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+•  Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+•  Neither the name of Michael O. McCracken nor the names of any contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+This program contains Source Code from the Omni Frameworks, available under the Omni Source Code License:
+
+OPEN PERMISSION TO USE AND REPRODUCE OMNI SOURCE CODE SOFTWARE
+
+Omni Source Code software is available from The Omni Group on their web site at https://www.omnigroup.com. 
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+Any original copyright notices and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
